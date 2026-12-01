@@ -1,0 +1,165 @@
+# Rencana Konten Instagram Resmi DWP Bapekom VIII Makassar (`@paguyuban_bapekom8`)
+
+Dokumen ini berisi pengelompokan seluruh laporan kegiatan Dharma Wanita Persatuan (DWP) Bapekom PU Wilayah VIII Makassar yang bersumber dari arsip dokumen dan PDF di folder ini, disusun **per postingan** dan diurutkan **dari kegiatan terlama ke terbaru** (Juni–September 2026).
+
+---
+
+## Ketentuan Desain & Identitas Visual (Acuan Canva MCP)
+
+Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
+
+- **Akun Instagram Resmi:** `@paguyuban_bapekom8` (DWP Bapekom VIII Makassar)
+- **Palet Warna:**
+  - **Warna Primer (Background / Dasar):** `#F6F0DF`
+  - **Warna Sekunder (Identitas PU):** `#374774` (Biru Tua PU) dan `#EAB630` (Kuning Emas PU)
+  - **Warna Tambahan:** `#EDEDEE`
+- **Tipografi:**
+  - **Font Utama (Judul/Isi):** `Poppins`, `Roboto`, atau `HK Grotesk Pro`
+  - **Font Hari Besar:** `DM Serif Display`
+
+---
+
+## Daftar Postingan (Urutan Terlama → Terbaru)
+
+### Postingan 1 — 10 Juni 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgZQpwTE72Q/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcdYqT11Q/-iPfuAC3Y9gQMShpEiEYLg/edit?utm_source=OC-AaEpElOl_Nh6&utm_medium=referral&utm_campaign=agent_connector_create_design_opened&utm_term=661c7516-f7cf-4606-95af-5bda52449628
+- **Nama Kegiatan:** Pengajian Rutin DWP Kementerian PU: *"Keluarga yang Dirindukan Surga"*
+- **Hari/Tanggal:** Rabu, 10 Juni 2026
+- **Lokasi / Format:** Daring (Zoom Meeting) — diikuti dari Ruang Rapat Bapekom VIII Makassar
+- **Sumber Dokumen:** `laporan kegiatan dharma wanita dwp.docx`, `laporan kegiatan dharma wanita dwp.pdf`, `tgl 29 laporan kegiatan dharma wanita dwp.pdf`
+- **Aset Dokumentasi:** 4 gambar (`image2.jpeg`–`image5.jpeg` di `.docx`: 1 flyer acara bersama Ustaz Hasyim Adnan, Lc., dan 3 foto peserta mengikuti pengajian)
+- **Catatan IG:** *Berdasarkan tangkapan layar akun `@paguyuban_bapekom8`, flyer kegiatan ini sudah terlihat pada unggahan terbaru di feed. Perlu dicek apakah ingin dipertahankan, dilengkapi carousel foto dokumentasi, atau dilewati.*
+- **Draf Caption Singkat IG:**
+  > Memperkuat fondasi spiritual keluarga di tengah dinamika tugas dan pengabdian. 🌙✨
+  >
+  > Pada Rabu, 10 Juni 2026, pengurus dan anggota DWP Bapekom PU Wilayah VIII Makassar mengikuti Pengajian Rutin DWP Kementerian PU secara daring dengan tema *"Keluarga yang Dirindukan Surga"* bersama Ustaz Hasyim Adnan, Lc. Semoga ilmu yang diperoleh menjadi berkah dan panduan dalam mewujudkan keluarga yang sakinah, mawaddah, wa rahmah.
+  >
+  > #DWPBapekomVIII #DWPBapekom8Makassar #DWPKementerianPU #PengajianRutinDWP #BPSDM #KementerianPU
+
+---
+
+### Postingan 2 — 10 Juli 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgZSMH6EwVk/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcdZ5AiO4/pt7izw4FsHwiNNpCxwBvRw/edit?utm_source=OC-AaEpElOl_Nh6&utm_medium=referral&utm_campaign=agent_connector_create_design_opened&utm_term=3776ff8f-1f80-4f4b-bd71-146b0561f5d2
+- **Nama Kegiatan:** Pembukaan Pameran Nasional & Puncak Syukuran HUT Dekranas ke-46
+- **Hari/Tanggal:** Jumat, 10 Juli 2026
+- **Lokasi / Format:** Trans Studio Mall (TSM) Makassar
+- **Sumber Dokumen:** `laporan kegiatan dharma wanita dwp.docx`, `laporan kegiatan dharma wanita dwp.pdf`, `tgl 29 laporan kegiatan dharma wanita dwp.pdf`
+- **Aset Dokumentasi:** 6 foto (`image6.jpeg`–`image11.jpeg` di `.docx`: foto bersama Ibu Kabalai Bapekom VIII Makassar & Ibu Wakil Menteri UMKM, foto bersama pengurus/anggota di area pameran dan backdrop HUT ke-46 Dekranas)
+- **Draf Caption Singkat IG:**
+  > Mendukung kriya, wastra, dan UMKM lokal Nusantara agar semakin berdaya saing! 🇮🇩✨
+  >
+  > Pada Jumat, 10 Juli 2026, DWP Bapekom Wilayah VIII Makassar menghadiri Pembukaan Pameran Nasional dan Puncak Syukuran HUT Dekranas ke-46 di Trans Studio Mall (TSM) Makassar yang mengusung tema *"Cipta Kriya Berkelanjutan, Perajin Mendunia"*. Turut hadir dan berfoto bersama Ibu Wakil Menteri UMKM serta jajaran pengurus DWP.
+  >
+  > #DWPBapekomVIII #Dekranas46 #CiptaKriyaBerkelanjutan #UMKMIndonesia #DWPPU #Makassar
+
+---
+
+### Postingan 3 — 28 Juli 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgZUZ_NE0v6/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcdo3n54Q/ZvXlHB7OXE9jqXO9_Luvng/edit?utm_source=OC-AaEpElOl_Nh6&utm_medium=referral&utm_campaign=agent_connector_create_design_opened&utm_term=369709d3-b637-436a-a0bd-1ef28996ea4d
+- **Nama Kegiatan:** Sosialisasi E-Reporting Program Kerja DWP
+- **Hari/Tanggal:** Selasa, 28 Juli 2026
+- **Lokasi / Format:** Daring (Zoom Meeting) & luring bersama DWP Lintas Balai se-Sulawesi Selatan (Ruang Rapat BBPJN Sul-Sel)
+- **Sumber Dokumen:** `laporan kegiatan dharma wanita dwp.docx`, `tgl 29 laporan kegiatan dharma wanita dwp.pdf`
+- **Aset Dokumentasi:** 7 gambar (`image12.jpeg`–`image18.jpeg` di `.docx`: slide Visi DWP, tangkapan layar Zoom bersama Ibu Ida Rachmawati Budi G Sadikin, foto peserta di ruang rapat, serta foto bersama Ketua DWP dan anggota lintas balai se-SulSel)
+- **Draf Caption Singkat IG:**
+  > Mewujudkan tata kelola organisasi yang profesional, transparan, dan akuntabel melalui digitalisasi pelaporan. 💻📊
+  >
+  > Pada Selasa, 28 Juli 2026, DWP Bapekom Wilayah VIII Makassar mengikuti Sosialisasi E-Reporting Program Kerja DWP bertema *"Terintegrasi, Akuntabel, dan Berkelanjutan"* bersama DWP lintas balai se-Sulawesi Selatan. Langkah nyata untuk pelaporan program kerja yang lebih tertib, akurat, dan tepat waktu!
+  >
+  > #DWPBapekomVIII #EReportingDWP #TataKelolaDWP #DWPLintasBalai #KementerianPU #Makassar
+
+---
+
+### Postingan 4 — 12 Agustus 2026
+- **Nama Kegiatan:** Pertandingan Gateball DWP Antar-Lintas Balai di Makassar
+- **Hari/Tanggal:** Rabu, 12 Agustus 2026 (08.00–14.00 WITA)
+- **Lokasi / Format:** Lapangan Gateball BBPJN Sulawesi Selatan, Jl. Batara Bira, Kec. Biringkanaya, Kota Makassar
+- **Sumber Dokumen:** `E-REPORTING DWP BAPEKOM VIII MAKASSAR BULAN AGUSTUS.docx` (Kegiatan 1)
+- **Aset Dokumentasi:** 6 foto (`image1.jpeg`–`image6.jpeg` di `.docx` bulan Agustus)
+- **Draf Caption Singkat IG:**
+  > Sportivitas, kekompakan, dan silaturahmi hangat di lapangan! 🏑✨
+  >
+  > Pada Rabu, 12 Agustus 2026, DWP Bapekom VIII Makassar turut berpartisipasi dalam Pertandingan Gateball DWP Antar-Lintas Balai di Lapangan Gateball BBPJN Sulawesi Selatan yang diikuti oleh 8 tim DWP lingkungan Kementerian PU se-Makassar. Terima kasih atas semangat kebersamaan dan sportivitas seluruh peserta!
+  >
+  > #DWPBapekomVIII #GateballDWP #DWPLintasBalai #KementerianPU #SilaturahmiPU #Makassar
+
+---
+
+### Postingan 5 — 13 Agustus 2026
+- **Nama Kegiatan:** DWP Mengajar: Edukasi Etika dan Sopan Santun (Semarak HUT RI ke-81)
+- **Hari/Tanggal:** Kamis, 13 Agustus 2026 (08.00–10.00 WITA)
+- **Lokasi / Format:** Aula SDN Kakatua, Jl. Gagak, Kec. Mariso, Kota Makassar
+- **Sumber Dokumen:** `E-REPORTING DWP BAPEKOM VIII MAKASSAR BULAN AGUSTUS.docx` (Kegiatan 2)
+- **Aset Dokumentasi:** 3 foto (`image7.jpeg`–`image9.jpeg` di `.docx` bulan Agustus)
+- **Draf Caption Singkat IG:**
+  > Menanamkan nilai etika, sopan santun, dan karakter positif sejak dini! 📚🇮🇩
+  >
+  > Dalam rangka memperingati HUT RI ke-81, DWP Bapekom VIII Makassar bersama DWP Unit Balai Kementerian PU Sulawesi Selatan melaksanakan kegiatan *DWP Mengajar: Edukasi Etika dan Sopan Santun* di Aula SDN Kakatua, Makassar (13/8/2026). Semoga bermanfaat dalam membentuk generasi muda yang santun dan berakhlak mulia.
+  >
+  > #DWPMengajar #DWPBapekomVIII #HUTRI81 #EdukasiKarakter #KementerianPU #Makassar
+
+---
+
+### Postingan 6 — 14 Agustus 2026
+- **Nama Kegiatan:** Senam Pagi dan Donor Darah Lintas Balai (Semarak HUT RI ke-81)
+- **Hari/Tanggal:** Jumat, 14 Agustus 2026 (07.00 WITA–selesai)
+- **Lokasi / Format:** Lapangan Kantor BJKW VI Makassar, Jl. Batara Bira, Kec. Biringkanaya, Kota Makassar
+- **Sumber Dokumen:** `E-REPORTING DWP BAPEKOM VIII MAKASSAR BULAN AGUSTUS.docx` (Kegiatan 3)
+- **Aset Dokumentasi:** 3 foto (`image10.jpeg`–`image12.jpeg` di `.docx` bulan Agustus)
+- **Draf Caption Singkat IG:**
+  > Sehat bersama, peduli sesama! ❤️🩸
+  >
+  > Pada Jumat, 14 Agustus 2026, pengurus dan anggota DWP Bapekom VIII Makassar mengikuti kegiatan Senam Pagi dan Donor Darah bersama karyawan/karyawati serta DWP Lintas Balai Kementerian PU di Kantor BJKW VI Makassar. Setetes darah kita, harapan bagi sesama.
+  >
+  > #DWPBapekomVIII #DonorDarah #SenamSehat #HUTRI81 #DWPLintasBalai #KementerianPU
+
+---
+
+### Postingan 7 — 17 Agustus 2026
+- **Nama Kegiatan:** Upacara Bendera Peringatan HUT RI ke-81 Tahun 2026
+- **Hari/Tanggal:** Senin, 17 Agustus 2026 (07.00–08.30 WITA)
+- **Lokasi / Format:** Kantor BPSDM Makassar, Jl. Batara Bira No. 14, Makassar
+- **Sumber Dokumen:** `E-REPORTING DWP BAPEKOM VIII MAKASSAR BULAN AGUSTUS.docx` (Kegiatan 4)
+- **Aset Dokumentasi:** 3 foto (`image13.jpeg`–`image15.jpeg` di `.docx` bulan Agustus)
+- **Draf Caption Singkat IG:**
+  > Dirgahayu Republik Indonesia ke-81! 🇮🇩✨
+  >
+  > Pada 17 Agustus 2026, Ketua dan anggota DWP Bapekom VIII Makassar mengikuti Upacara Peringatan HUT Kemerdekaan RI ke-81 bersama keluarga besar Kementerian PU se-Sulawesi Selatan di Kantor BPSDM Makassar. Terus melangkah bersama dengan semangat pengabdian untuk negeri.
+  >
+  > #HUTRI81 #DirgahayuIndonesia #DWPBapekomVIII #BPSDM #KementerianPU #Makassar
+
+---
+
+### Postingan 8 — 9 September 2026
+- **Nama Kegiatan:** Sosialisasi Program Vaksinasi HPV & Deteksi Dini Kanker Payudara (Kick-Off Program Kesehatan DWP)
+- **Hari/Tanggal:** Rabu, 9 September 2026
+- **Lokasi / Format:** Daring (Zoom Meeting) — DWP Pusat bekerja sama dengan Bio Farma & Siloam Hospitals
+- **Sumber Dokumen:** `LAPORAN E-REPORTING KEGIATAN DWP BAPEKOM WILAYAH VIII MAKASSAR.docx` (Kegiatan 1)
+- **Aset Dokumentasi:** 2 foto (`image1.jpeg`–`image2.jpeg` di `.docx` bulan September)
+- **Draf Caption Singkat IG:**
+  > Perempuan sehat, keluarga kuat! 🌸🩺
+  >
+  > Pada Rabu, 9 September 2026, DWP Bapekom VIII Makassar mengikuti Kick-Off Program Kesehatan DWP: *Sosialisasi Program Vaksinasi HPV dan Deteksi Dini Kanker Payudara (SADARI)* secara daring bersama DWP Pusat, Bio Farma, dan Siloam Hospitals. Mari tingkatkan kesadaran pencegahan dan deteksi dini demi kualitas kesehatan perempuan Indonesia.
+  >
+  > #DWPBapekomVIII #ProgramKesehatanDWP #VaksinasiHPV #DeteksiDini #SADARI #KementerianPU
+
+---
+
+### Postingan 9 — 21 September 2026
+- **Nama Kegiatan:** Pelatihan Public Speaking: *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"*
+- **Hari/Tanggal:** Senin, 21 September 2026 (09.00–12.30 WITA)
+- **Lokasi / Format:** Ruang Rapat Aula Bili-Bili, BBWS Pompengan Jeneberang (Daring via Zoom Meeting bersama DWP Lintas Balai)
+- **Sumber Dokumen:** `LAPORAN E-REPORTING KEGIATAN DWP BAPEKOM WILAYAH VIII MAKASSAR.docx` (Kegiatan 2)
+- **Aset Dokumentasi:** 3 foto (`image3.jpeg`–`image5.jpeg` di `.docx` bulan September)
+- **Draf Caption Singkat IG:**
+  > Komunikasi yang efektif adalah kunci kepercayaan diri dan personal branding yang positif! 🎤✨
+  >
+  > Pada Senin, 21 September 2026, DWP Bapekom VIII Makassar bersama DWP Lintas Balai Kementerian PU se-Sulawesi Selatan mengikuti Pelatihan *Public Speaking* bertema *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"* di Aula Bili-Bili BBWS Pompengan Jeneberang. Siap tampil lebih percaya diri dan profesional dalam setiap peran!
+  >
+  > #DWPBapekomVIII #PublicSpeaking #PersonalBranding #DWPLintasBalai #KementerianPU #Makassar
