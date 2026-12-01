@@ -77,6 +77,9 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ---
 
 ### Postingan 4 — 12 Agustus 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya Editorial IG Pemerintah)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgZXHJdE2eO/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcdm2V7W4/hkoZzfEISLTel-IW88wExw/edit?utm_source=OC-AaEpElOl_Nh6&utm_medium=referral&utm_campaign=agent_connector_create_design_opened&utm_term=73cbfc35-a043-4958-8ae7-32343574c124
 - **Nama Kegiatan:** Pertandingan Gateball DWP Antar-Lintas Balai di Makassar
 - **Hari/Tanggal:** Rabu, 12 Agustus 2026 (08.00–14.00 WITA)
 - **Lokasi / Format:** Lapangan Gateball BBPJN Sulawesi Selatan, Jl. Batara Bira, Kec. Biringkanaya, Kota Makassar
