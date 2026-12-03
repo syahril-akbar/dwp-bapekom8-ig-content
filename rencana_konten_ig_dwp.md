@@ -95,6 +95,9 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ---
 
 ### Postingan 5 — 13 Agustus 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Editorial Magazine)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgegG_Gkf7B/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcpQ5NHCI/edit
 - **Nama Kegiatan:** DWP Mengajar: Edukasi Etika dan Sopan Santun (Semarak HUT RI ke-81)
 - **Hari/Tanggal:** Kamis, 13 Agustus 2026 (08.00–10.00 WITA)
 - **Lokasi / Format:** Aula SDN Kakatua, Jl. Gagak, Kec. Mariso, Kota Makassar
@@ -103,13 +106,18 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 - **Draf Caption Singkat IG:**
   > Menanamkan nilai etika, sopan santun, dan karakter positif sejak dini! 📚🇮🇩
   >
-  > Dalam rangka memperingati HUT RI ke-81, DWP Bapekom VIII Makassar bersama DWP Unit Balai Kementerian PU Sulawesi Selatan melaksanakan kegiatan *DWP Mengajar: Edukasi Etika dan Sopan Santun* di Aula SDN Kakatua, Makassar (13/8/2026). Semoga bermanfaat dalam membentuk generasi muda yang santun dan berakhlak mulia.
+  > Dalam rangka memperingati HUT RI ke-81 Tahun 2026, DWP Bapekom VIII Makassar menghadiri kegiatan *DWP Mengajar: Edukasi Etika dan Sopan Santun* bertema *"Mendidik Dengan Hati, Menginspirasi Negeri"* yang diselenggarakan oleh DWP Unit Balai Kementerian PU Sulawesi Selatan pada Kamis, 13 Agustus 2026 (08.00–10.00 WITA) di Aula SDN Kakatua, Jl. Gagak, Kec. Mariso, Kota Makassar.
+  >
+  > Turut hadir mewakili DWP Bapekom VIII Makassar: Ketua DWP Bapekom VIII Ibu Murni Widiyanto, bersama anggota Ibu Eka Erwin dan Ibu Lia Benyamin. Semoga kegiatan ini bermanfaat dalam membentuk peserta didik yang berkarakter, santun, dan berakhlak baik.
   >
   > #DWPMengajar #DWPBapekomVIII #HUTRI81 #EdukasiKarakter #KementerianPU #Makassar
 
 ---
 
 ### Postingan 6 — 14 Agustus 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya Pinboard `@pu_bpsdm_bapekom8`)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DgekITbEfXt/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcpuFPhrI/edit
 - **Nama Kegiatan:** Senam Pagi dan Donor Darah Lintas Balai (Semarak HUT RI ke-81)
 - **Hari/Tanggal:** Jumat, 14 Agustus 2026 (07.00 WITA–selesai)
 - **Lokasi / Format:** Lapangan Kantor BJKW VI Makassar, Jl. Batara Bira, Kec. Biringkanaya, Kota Makassar
@@ -118,9 +126,11 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 - **Draf Caption Singkat IG:**
   > Sehat bersama, peduli sesama! ❤️🩸
   >
-  > Pada Jumat, 14 Agustus 2026, pengurus dan anggota DWP Bapekom VIII Makassar mengikuti kegiatan Senam Pagi dan Donor Darah bersama karyawan/karyawati serta DWP Lintas Balai Kementerian PU di Kantor BJKW VI Makassar. Setetes darah kita, harapan bagi sesama.
+  > Pada Jumat, 14 Agustus 2026 (07.00 WITA–selesai), DWP Bapekom VIII Makassar mengikuti kegiatan Senam Pagi dan Donor Darah Lintas Balai dalam rangka memperingati HUT RI ke-81 di Lapangan & Auditorium Kantor BJKW VI Makassar, Jl. Batara Bira, Kec. Biringkanaya. Kegiatan ini diikuti oleh seluruh karyawan, karyawati, serta Ibu-Ibu DWP Lintas Balai Kementerian Pekerjaan Umum.
   >
-  > #DWPBapekomVIII #DonorDarah #SenamSehat #HUTRI81 #DWPLintasBalai #KementerianPU
+  > Turut hadir mewakili DWP Bapekom VIII Makassar: Ibu Mimi Widiyanto, Ibu Eka Erwin, Ibu Hadra Hanafi, dan Ibu Anni Amir.
+  >
+  > #DWPBapekomVIII #DonorDarah #SenamSehat #HUTRI81 #DWPLintasBalai #KementerianPU #Makassar
 
 ---
 
