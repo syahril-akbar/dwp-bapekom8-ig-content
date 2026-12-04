@@ -157,6 +157,7 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ### Postingan 8 — 9 September 2026
 - **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Modular Bento Institusional)
 - **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/Dgg_xsdEzsy/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcv8muuq0/edit
 - **Nama Kegiatan:** Sosialisasi Program Vaksinasi HPV & Deteksi Dini Kanker Payudara (Kick-Off Program Kesehatan DWP)
 - **Hari/Tanggal:** Rabu, 9 September 2026
 - **Lokasi / Format:** Daring (Zoom Meeting) — DWP Pusat bekerja sama dengan Bio Farma & Siloam Hospitals
@@ -176,6 +177,7 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ### Postingan 9 — 21 September 2026
 - **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Pinterest Bold Navy Hero & 2×3 Bento)
 - **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghAjV3k9xu/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcv-B9nqk/edit
 - **Nama Kegiatan:** Pelatihan Public Speaking: *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"*
 - **Hari/Tanggal:** Senin, 21 September 2026 (09.00–12.30 WITA)
 - **Lokasi / Format:** Ruang Rapat Aula Bili-Bili, BBWS Pompengan Jeneberang (Daring via Zoom Meeting bersama DWP Lintas Balai)
@@ -195,6 +197,7 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ### Postingan 10 — 27 November 2026
 - **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
 - **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghEE3uE2kc/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcv4mVpzs/edit
 - **Nama Kegiatan:** Senam Bersama dan Aksi Peduli Lingkungan
 - **Hari/Tanggal:** Jumat, 27 November 2026
 - **Lokasi / Format:** Lingkungan BBPJN Sulawesi Selatan (senam bersama) & Kawasan Bendungan Bili-Bili (penanaman pohon)
@@ -214,6 +217,7 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ### Postingan 11 — November 2026 (Hari Bakti PU ke-81)
 - **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
 - **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghEyf1E8l_/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcvzt4RxI/edit
 - **Nama Kegiatan:** Aksi Tanam Pohon Memperingati Hari Bakti PU ke-81 Tahun 2026
 - **Hari/Tanggal:** November 2026 *(tanggal spesifik belum tertulis di dokumen)*
 - **Lokasi / Format:** Kawasan Arboretum 3 Bendungan Bili-Bili, Desa Bili-Bili, Kec. Bontomarannu, Kab. Gowa, Sulawesi Selatan (Diselenggarakan oleh BBWS Pompengan Jeneberang bersama DWP UPT Balai Kementerian PU se-Provinsi Sulawesi Selatan)
@@ -233,6 +237,7 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ### Postingan 12 — 30 November 2026
 - **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
 - **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghFVvaE6Ra/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcv4omfaU/edit
 - **Nama Kegiatan:** Pertandingan Gateball Antar Lintas Balai
 - **Hari/Tanggal:** Senin, 30 November 2026 *(terkonfirmasi pada spanduk foto kegiatan; di `.docx` tertulis "Rabu")*
 - **Lokasi / Format:** Lapangan Gateball BBPJN Sulawesi Selatan (diikuti 8 tim DWP unit kerja Kementerian PU wilayah Makassar)

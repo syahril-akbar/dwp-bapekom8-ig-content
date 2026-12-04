@@ -46,8 +46,8 @@ Lihat pelacak lengkap di [todo.md](todo.md) dan draf caption di [rencana_konten_
 | 5 | 13 Agustus 2026 | DWP Mengajar: Edukasi Etika & Sopan Santun | [Canva](https://www.canva.com/design/DAHcpQ5NHCI/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DgegG_Gkf7B/) |
 | 6 | 14 Agustus 2026 | Senam Pagi & Donor Darah Lintas Balai | [Canva](https://www.canva.com/design/DAHcpuFPhrI/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DgekITbEfXt/) |
 | 7 | 17 Agustus 2026 | Upacara Bendera Peringatan HUT RI ke-81 | [Canva](https://www.canva.com/design/DAHcvWR8a_Q/l38_NuO-l_CrUm7S_C0GYQ/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/Dgg-4yykwZX/) |
-| 8 | 9 September 2026 | Sosialisasi Vaksinasi HPV & Deteksi Dini Kanker Payudara | *Modular Bento PNG* | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/Dgg_xsdEzsy/) |
-| 9 | 21 September 2026 | Pelatihan Public Speaking DWP Lintas Balai | *Pinterest Bold Navy PNG* | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghAjV3k9xu/) |
-| 10 | 27 November 2026 | Senam Bersama dan Aksi Peduli Lingkungan | *Gaya `@pu_bpsdm_bapekom8`* | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghEE3uE2kc/) |
-| 11 | November 2026 | Aksi Tanam Pohon Hari Bakti PU ke-81 | *Gaya `@pu_bpsdm_bapekom8`* | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghEyf1E8l_/) |
-| 12 | 30 November 2026 | Pertandingan Gateball Antar Lintas Balai | *Gaya `@pu_bpsdm_bapekom8`* | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghFVvaE6Ra/) |
+| 8 | 9 September 2026 | Sosialisasi Vaksinasi HPV & Deteksi Dini Kanker Payudara | [Canva](https://www.canva.com/design/DAHcv8muuq0/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/Dgg_xsdEzsy/) |
+| 9 | 21 September 2026 | Pelatihan Public Speaking DWP Lintas Balai | [Canva](https://www.canva.com/design/DAHcv-B9nqk/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghAjV3k9xu/) |
+| 10 | 27 November 2026 | Senam Bersama dan Aksi Peduli Lingkungan | [Canva](https://www.canva.com/design/DAHcv4mVpzs/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghEE3uE2kc/) |
+| 11 | November 2026 | Aksi Tanam Pohon Hari Bakti PU ke-81 | [Canva](https://www.canva.com/design/DAHcvzt4RxI/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghEyf1E8l_/) |
+| 12 | 30 November 2026 | Pertandingan Gateball Antar Lintas Balai | [Canva](https://www.canva.com/design/DAHcv4omfaU/edit) | [IG Post](https://www.instagram.com/paguyuban_bapekom8/p/DghFVvaE6Ra/) |
