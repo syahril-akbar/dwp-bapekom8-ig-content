@@ -1,6 +1,6 @@
 # Rencana Konten Instagram Resmi DWP Bapekom VIII Makassar (`@paguyuban_bapekom8`)
 
-Dokumen ini berisi pengelompokan seluruh laporan kegiatan Dharma Wanita Persatuan (DWP) Bapekom PU Wilayah VIII Makassar yang bersumber dari arsip dokumen dan PDF di folder ini, disusun **per postingan** dan diurutkan **dari kegiatan terlama ke terbaru** (Juni–September 2026).
+Dokumen ini berisi pengelompokan seluruh laporan kegiatan Dharma Wanita Persatuan (DWP) Bapekom PU Wilayah VIII Makassar yang bersumber dari arsip dokumen dan PDF di folder ini, disusun **per postingan** dan diurutkan **dari kegiatan terlama ke terbaru** (Juni–November 2026).
 
 ---
 
@@ -135,21 +135,28 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 ---
 
 ### Postingan 7 — 17 Agustus 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Modern Institusional Photo-First)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/Dgg-4yykwZX/
+- **Link Desain Canva:** https://www.canva.com/design/DAHcvWR8a_Q/l38_NuO-l_CrUm7S_C0GYQ/edit
 - **Nama Kegiatan:** Upacara Bendera Peringatan HUT RI ke-81 Tahun 2026
 - **Hari/Tanggal:** Senin, 17 Agustus 2026 (07.00–08.30 WITA)
-- **Lokasi / Format:** Kantor BPSDM Makassar, Jl. Batara Bira No. 14, Makassar
+- **Lokasi / Format:** Makassar, Sulawesi Selatan (nama kantor tidak dicantumkan)
 - **Sumber Dokumen:** `E-REPORTING DWP BAPEKOM VIII MAKASSAR BULAN AGUSTUS.docx` (Kegiatan 4)
 - **Aset Dokumentasi:** 3 foto (`image13.jpeg`–`image15.jpeg` di `.docx` bulan Agustus)
 - **Draf Caption Singkat IG:**
   > Dirgahayu Republik Indonesia ke-81! 🇮🇩✨
   >
-  > Pada 17 Agustus 2026, Ketua dan anggota DWP Bapekom VIII Makassar mengikuti Upacara Peringatan HUT Kemerdekaan RI ke-81 bersama keluarga besar Kementerian PU se-Sulawesi Selatan di Kantor BPSDM Makassar. Terus melangkah bersama dengan semangat pengabdian untuk negeri.
+  > Pada Senin, 17 Agustus 2026 (07.00–08.30 WITA), Ketua dan anggota DWP Bapekom VIII Makassar mengikuti Upacara Bendera Peringatan HUT Kemerdekaan RI ke-81 bersama karyawan, karyawati, serta keluarga besar DWP Kementerian Pekerjaan Umum se-Sulawesi Selatan di Makassar.
   >
-  > #HUTRI81 #DirgahayuIndonesia #DWPBapekomVIII #BPSDM #KementerianPU #Makassar
+  > Turut hadir mewakili DWP Bapekom VIII Makassar: Ketua DWP Bapekom VIII Makassar Ibu Mimi Widiyanto, bersama Ibu Eka Erwin, Ibu Hadra Hanafi, Ibu Hasna Rusyandy, dan Ibu Anni Amir. Terus melangkah bersama dengan semangat pengabdian untuk negeri!
+  >
+  > #HUTRI81 #DirgahayuIndonesia #DWPBapekomVIII #KementerianPU #Makassar
 
 ---
 
 ### Postingan 8 — 9 September 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Modular Bento Institusional)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/Dgg_xsdEzsy/
 - **Nama Kegiatan:** Sosialisasi Program Vaksinasi HPV & Deteksi Dini Kanker Payudara (Kick-Off Program Kesehatan DWP)
 - **Hari/Tanggal:** Rabu, 9 September 2026
 - **Lokasi / Format:** Daring (Zoom Meeting) — DWP Pusat bekerja sama dengan Bio Farma & Siloam Hospitals
@@ -158,21 +165,84 @@ Berdasarkan panduan visual media sosial **BPSDM / Kementerian PU**:
 - **Draf Caption Singkat IG:**
   > Perempuan sehat, keluarga kuat! 🌸🩺
   >
-  > Pada Rabu, 9 September 2026, DWP Bapekom VIII Makassar mengikuti Kick-Off Program Kesehatan DWP: *Sosialisasi Program Vaksinasi HPV dan Deteksi Dini Kanker Payudara (SADARI)* secara daring bersama DWP Pusat, Bio Farma, dan Siloam Hospitals. Mari tingkatkan kesadaran pencegahan dan deteksi dini demi kualitas kesehatan perempuan Indonesia.
+  > Pada Rabu, 9 September 2026, DWP Bapekom VIII Makassar mengikuti Kick-Off Program Kesehatan DWP serentak se-Indonesia: *Sosialisasi Program Vaksinasi HPV dan Deteksi Dini Kanker Payudara (SADARI)* secara daring via Zoom Meeting oleh DWP Pusat bekerja sama dengan Bio Farma dan Siloam Hospitals.
+  >
+  > Turut hadir mewakili DWP Bapekom VIII Makassar: Ibu Mimi Widyanto, Ibu Eka Erwin, Ibu Adriana Hamzah, Ibu Hadra Hanafi, Ibu Hasna Rusyandi, Ibu Lia Benyamin, dan Ibu Anni Amir. Mari tingkatkan kesadaran pencegahan dan deteksi dini demi kualitas kesehatan perempuan dan keluarga!
   >
   > #DWPBapekomVIII #ProgramKesehatanDWP #VaksinasiHPV #DeteksiDini #SADARI #KementerianPU
 
 ---
 
 ### Postingan 9 — 21 September 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Pinterest Bold Navy Hero & 2×3 Bento)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghAjV3k9xu/
 - **Nama Kegiatan:** Pelatihan Public Speaking: *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"*
 - **Hari/Tanggal:** Senin, 21 September 2026 (09.00–12.30 WITA)
 - **Lokasi / Format:** Ruang Rapat Aula Bili-Bili, BBWS Pompengan Jeneberang (Daring via Zoom Meeting bersama DWP Lintas Balai)
 - **Sumber Dokumen:** `LAPORAN E-REPORTING KEGIATAN DWP BAPEKOM WILAYAH VIII MAKASSAR.docx` (Kegiatan 2)
 - **Aset Dokumentasi:** 3 foto (`image3.jpeg`–`image5.jpeg` di `.docx` bulan September)
 - **Draf Caption Singkat IG:**
-  > Komunikasi yang efektif adalah kunci kepercayaan diri dan personal branding yang positif! 🎤✨
+  > Komunikasi yang efektif adalah kunci kepercayaan diri dan *personal branding* yang positif! 🎤✨
   >
-  > Pada Senin, 21 September 2026, DWP Bapekom VIII Makassar bersama DWP Lintas Balai Kementerian PU se-Sulawesi Selatan mengikuti Pelatihan *Public Speaking* bertema *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"* di Aula Bili-Bili BBWS Pompengan Jeneberang. Siap tampil lebih percaya diri dan profesional dalam setiap peran!
+  > Pada Senin, 21 September 2026 (09.00–12.30 WITA), DWP Bapekom VIII Makassar bersama 8 unit DWP Lintas Balai Kementerian PU se-Sulawesi Selatan mengikuti Pelatihan *Public Speaking* bertema *"Membangun Kepercayaan Diri dan Komunikasi yang Efektif"* secara daring di Ruang Rapat Aula Bili-Bili, BBWS Pompengan Jeneberang.
+  >
+  > Materi menekankan pentingnya penampilan, bahasa tubuh, senyum, kontak mata, postur tubuh, serta teknik berbicara efektif dalam mendukung peran organisasi maupun keseharian.
   >
   > #DWPBapekomVIII #PublicSpeaking #PersonalBranding #DWPLintasBalai #KementerianPU #Makassar
+
+---
+
+### Postingan 10 — 27 November 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghEE3uE2kc/
+- **Nama Kegiatan:** Senam Bersama dan Aksi Peduli Lingkungan
+- **Hari/Tanggal:** Jumat, 27 November 2026
+- **Lokasi / Format:** Lingkungan BBPJN Sulawesi Selatan (senam bersama) & Kawasan Bendungan Bili-Bili (penanaman pohon)
+- **Sumber Dokumen:** `E-REPORTING KEGIATAN DWP BAPEKOM VIII MAKASAR.docx` (Kegiatan 1 — Bulan November)
+- **Aset Dokumentasi:** 3 foto (`assets/photos/10_27-nov-2026_senam-peduli-lingkungan/1_image1.jpeg`–`3_image3.jpeg`)
+- **Draf Caption Singkat IG:**
+  > Sehat raganya, lestari alamnya! 🌿💪
+  >
+  > Pada Jumat, 27 November 2026, DWP Bapekom PU Wilayah VIII Makassar melaksanakan rangkaian kegiatan diawali dengan senam bersama di lingkungan BBPJN Sulawesi Selatan untuk menjaga kebugaran dan mempererat silaturahmi, kemudian dilanjutkan dengan aksi peduli lingkungan berupa penanaman pohon di kawasan Bendungan Bili-Bili.
+  >
+  > Turut hadir mewakili DWP Bapekom PU Wilayah VIII Makassar: Ibu Mimi Widyanto, Ibu Eka Erwin, Ibu Hj. Hadra Hanafi, Ibu Anni Amir, dan Ibu Fajriah Teddy. Semoga semangat hidup sehat dan kepedulian terhadap kelestarian lingkungan terus terjaga!
+  >
+  > #DWPBapekomVIII #SenamSehat #PeduliLingkungan #PenanamanPohon #BiliBili #KementerianPU #Makassar
+
+---
+
+### Postingan 11 — November 2026 (Hari Bakti PU ke-81)
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghEyf1E8l_/
+- **Nama Kegiatan:** Aksi Tanam Pohon Memperingati Hari Bakti PU ke-81 Tahun 2026
+- **Hari/Tanggal:** November 2026 *(tanggal spesifik belum tertulis di dokumen)*
+- **Lokasi / Format:** Kawasan Arboretum 3 Bendungan Bili-Bili, Desa Bili-Bili, Kec. Bontomarannu, Kab. Gowa, Sulawesi Selatan (Diselenggarakan oleh BBWS Pompengan Jeneberang bersama DWP UPT Balai Kementerian PU se-Provinsi Sulawesi Selatan)
+- **Sumber Dokumen:** `E-REPORTING KEGIATAN DWP BAPEKOM VIII MAKASAR.docx` (Kegiatan 2 — Bulan November)
+- **Aset Dokumentasi:** 3 foto (`assets/photos/11_nov-2026_tanam-pohon-harbak-pu-81/1_image4.jpeg`–`3_image6.jpeg`)
+- **Draf Caption Singkat IG:**
+  > Merawat bumi dan menjaga kelestarian kawasan konservasi Bendungan Bili-Bili! 🌱🇮🇩
+  >
+  > Dalam rangka memperingati Hari Bakti Pekerjaan Umum (PU) ke-81 Tahun 2026, DWP Bapekom PU Wilayah VIII Makassar bersama DWP UPT Balai Kementerian PU se-Provinsi Sulawesi Selatan menghadiri Aksi Tanam Pohon yang digelar oleh BBWS Pompengan Jeneberang di kawasan Arboretum 3 Bendungan Bili-Bili, Desa Bili-Bili, Kec. Bontomarannu, Kab. Gowa.
+  >
+  > Turut hadir mewakili DWP Bapekom PU Wilayah VIII Makassar: Ibu Mimi Widyanto, Ibu Eka Erwin, Ibu Hj. Hadra Hanafi, Ibu Anni Amir, dan Ibu Fajriah Teddy. Bersama menjaga infrastruktur sumber daya air tetap hijau dan asri!
+  >
+  > #HariBaktiPU81 #HarbakPU81 #AksiTanamPohon #BendunganBiliBili #DWPBapekomVIII #KementerianPU
+
+---
+
+### Postingan 12 — 30 November 2026
+- **Status:** ✅ Sudah Diposting (Carousel 3 Slide — Gaya `@pu_bpsdm_bapekom8`)
+- **Link Postingan IG:** https://www.instagram.com/paguyuban_bapekom8/p/DghFVvaE6Ra/
+- **Nama Kegiatan:** Pertandingan Gateball Antar Lintas Balai
+- **Hari/Tanggal:** Senin, 30 November 2026 *(terkonfirmasi pada spanduk foto kegiatan; di `.docx` tertulis "Rabu")*
+- **Lokasi / Format:** Lapangan Gateball BBPJN Sulawesi Selatan (diikuti 8 tim DWP unit kerja Kementerian PU wilayah Makassar)
+- **Sumber Dokumen:** `E-REPORTING KEGIATAN DWP BAPEKOM VIII MAKASAR.docx` (Kegiatan 3 — Bulan November)
+- **Aset Dokumentasi:** 3 foto (`assets/photos/12_30-nov-2026_gateball-november/1_image7.jpeg`–`3_image9.jpeg`)
+- **Draf Caption Singkat IG:**
+  > Sportivitas, kebersamaan, dan silaturahmi hangat di lapangan! 🏑✨
+  >
+  > Pada 30 November 2026, DWP Bapekom PU Wilayah VIII Makassar turut berpartisipasi dalam Pertandingan Gateball Antar Lintas Balai di Lapangan Gateball BBPJN Sulawesi Selatan yang diikuti oleh 8 tim DWP unit kerja Kementerian PU di wilayah Makassar.
+  >
+  > DWP Bapekom PU Wilayah VIII Makassar diwakili oleh Ibu Mimi Widyanto, Ibu Eka Erwin, Ibu Hj. Hadra Hanafi, Ibu Anni Amir, dan Ibu Adriana Hamzah. Terima kasih atas semangat sportivitas dan keakraban seluruh peserta!
+  >
+  > #DWPBapekomVIII #GateballDWP #DWPLintasBalai #KementerianPU #Makassar
